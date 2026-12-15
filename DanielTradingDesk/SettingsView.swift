@@ -16,7 +16,7 @@ struct SettingsView: View {
                                 .clipShape(Circle())
 
                             VStack(alignment: .leading, spacing: 4) {
-                                Text("다니엘의 트레이딩 데스크")
+                                Text("Daniel")
                                     .font(.title3.bold())
                                     .foregroundColor(.white)
                                 Text("SMC 모의 자동매매 · 가상 머니 전용")
