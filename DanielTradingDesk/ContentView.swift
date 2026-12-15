@@ -34,7 +34,7 @@ struct DeskView: View {
                 DeskWebView(model: webModel)
             }
             .background(Color.black)
-            .navigationTitle("다니엘의 트레이딩 데스크")
+            .navigationTitle("Daniel")
             .navigationBarTitleDisplayMode(.inline)
             .toolbar {
                 ToolbarItemGroup(placement: .navigationBarTrailing) {
@@ -71,7 +71,7 @@ struct DeskView: View {
                 .overlay(Circle().stroke(Color.white.opacity(0.2), lineWidth: 1))
 
             VStack(alignment: .leading, spacing: 4) {
-                Text("다니엘의 트레이딩 데스크")
+                Text("Daniel")
                     .font(.headline)
                     .foregroundColor(.white)
                 Text("자산 · 포지션 · 미실현 PnL은 아래 데스크에서 실시간으로 확인해")
